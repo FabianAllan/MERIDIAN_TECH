@@ -1,0 +1,9 @@
+# OS
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+
+# Future-proofing (if you ever add npm tooling)
+node_modules/
