@@ -2,7 +2,7 @@
 
 Professional website for Meridian Tech — technology consulting for small businesses and startups.
 
-**Live site:** https://meridianconsult.tech *(once deployed)*
+**Live site:** https://meridianconsult.tech 
 
 ## About
 
