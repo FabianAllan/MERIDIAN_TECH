@@ -30,15 +30,9 @@ meridian-tech/
 └── vercel.json                Clean URLs, security and cache headers
 ```
 
-## Sample data
+## Portfolio content
 
-Some case study figures are **sample placeholders**, not real results. They are marked with a visible "Sample" badge on the page and a `PLACEHOLDER` comment in the HTML. Before relying on the site, find them with:
-
-```
-grep -rn "PLACEHOLDER" --include=*.html .
-```
-
-Replace each figure with a real one and remove its badge and comment.
+Case studies describe real projects only. Screenshots live in `assets/images/work/` as WebP and must show demo data, never real client or personal data. If a figure is ever added as a placeholder, give it the `sample-badge` class and a `PLACEHOLDER` comment so `grep -rn PLACEHOLDER --include=*.html .` finds it.
 
 ## Local development
 

@@ -316,39 +316,43 @@
                 <div class="section-head reveal">
                     <p class="eyebrow">Selected work</p>
                     <h2>Projects across web, data and networking</h2>
-                    <!-- PLACEHOLDER: remove this note once every sample figure below is replaced with real results. -->
-                    <p>Figures marked <span class="sample-badge">Sample</span> are illustrative placeholders and will be replaced with measured results.</p>
+                    <p>Real systems built for real problems, from automated rent collection to building-wide networks.</p>
                 </div>
 
                 <div class="portfolio-list">
 
                     <article class="case-study reveal">
                         <div class="case-study-body">
-                            <p class="case-study-kicker">Database &amp; web · Education</p>
-                            <h3>Student Management System</h3>
+                            <p class="case-study-kicker">Web application · Real estate</p>
+                            <h3>Property Management System with M-Pesa Payments</h3>
                             <dl>
                                 <div>
                                     <dt>Challenge</dt>
-                                    <dd>A university needed one reliable place for student records, which were spread across separate files and slow to report on.</dd>
+                                    <dd>A real estate agency was tracking properties, tenants and rent by hand. Payments came in through M-Pesa and the bank, and someone had to match each one to the right tenant, chase arrears and work out late penalties.</dd>
                                 </div>
                                 <div>
                                     <dt>Approach</dt>
-                                    <dd>Designed a relational database for students, courses, enrolments and results, then built a web interface and PHP backend with role-based access for staff.</dd>
+                                    <dd>Built a web application covering properties, units, tenants, leases, utility billing and payments. It integrates with M-Pesa and Equity Bank's Jenga API to receive payments automatically, reads payment SMS messages, and matches each payment to a tenant by account reference, house number or phone number. Anything it can't match with confidence is held for a person to review instead of being guessed.</dd>
                                 </div>
                                 <div>
                                     <dt>Outcome</dt>
-                                    <dd>Records now live in a single system with consistent data, and staff can look up students and produce reports from the browser.</dd>
+                                    <dd>Rent, utility charges and penalties are generated on schedule. Tenants get SMS and email reminders, arrears statements and receipts come out of the system, and the dashboard shows occupancy, collections and outstanding balances at a glance.</dd>
                                 </div>
                             </dl>
                             <div class="case-study-tags">
-                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
+                                <span>PHP</span><span>MySQL</span><span>M-Pesa C2B</span><span>Jenga API</span><span>SMS &amp; email</span><span>Cron automation</span>
                             </div>
                         </div>
-                        <!-- PLACEHOLDER: sample metrics, replace with real figures -->
-                        <div class="case-study-metrics" data-sample="true">
-                            <span class="sample-badge">Sample</span>
-                            <div class="metric"><strong>3,000+</strong><span>student records migrated</span></div>
-                            <div class="metric"><strong>60%</strong><span>less time to produce term reports</span></div>
+                        <div class="case-study-metrics">
+                            <p class="case-study-kicker">Key features</p>
+                            <ul class="check-list">
+                                <li>Automatic M-Pesa and bank payment capture</li>
+                                <li>Payment matching with duplicate detection</li>
+                                <li>Monthly rent and utility charges (water, electricity, internet)</li>
+                                <li>Late penalties and arrears statements</li>
+                                <li>Rent and lease renewal reminders</li>
+                                <li>Role-based logins, CSRF protection and automated backups</li>
+                            </ul>
                         </div>
                     </article>
 
@@ -376,38 +380,55 @@
                         </div>
                         <div class="case-study-metrics">
                             <div class="metric"><strong>10</strong><span>floors connected</span></div>
-                            <!-- PLACEHOLDER: sample metric, replace with a real figure -->
-                            <div class="metric" data-sample="true"><span class="sample-badge">Sample</span><strong>99.9%</strong><span>network uptime in the first year</span></div>
+                            <div class="metric"><strong>2</strong><span>separate networks for staff and guests</span></div>
                         </div>
                     </article>
 
                     <article class="case-study reveal">
                         <div class="case-study-body">
-                            <p class="case-study-kicker">Web application · Real estate</p>
-                            <h3>Web-Based Property Management System</h3>
+                            <p class="case-study-kicker">Database &amp; web · Academic project</p>
+                            <h3>Student Management System</h3>
                             <dl>
                                 <div>
                                     <dt>Challenge</dt>
-                                    <dd>A real estate agency was tracking properties, tenants and rent payments by hand, which made it hard to see what was owed and what was vacant.</dd>
+                                    <dd>As a research project for a computer science course at Kenya Methodist University, the goal was to replace scattered student records with one system that staff and students could both use.</dd>
                                 </div>
                                 <div>
                                     <dt>Approach</dt>
-                                    <dd>Built a responsive web application with a PHP and MySQL backend for listings, tenants, leases and rent tracking, usable from office computers and phones.</dd>
+                                    <dd>Designed a relational database for departments, students, courses and grades, then built a PHP web application with separate admin and student logins.</dd>
                                 </div>
                                 <div>
                                     <dt>Outcome</dt>
-                                    <dd>The agency manages its portfolio from one dashboard, with vacancies and outstanding rent visible at a glance.</dd>
+                                    <dd>Administrators manage students, courses and a grade book from one dashboard. Students sign in to a portal to see their transcript and GPA, which is calculated automatically.</dd>
                                 </div>
                             </dl>
                             <div class="case-study-tags">
-                                <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Responsive design</span>
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
                             </div>
                         </div>
-                        <!-- PLACEHOLDER: sample metrics, replace with real figures -->
-                        <div class="case-study-metrics" data-sample="true">
-                            <span class="sample-badge">Sample</span>
-                            <div class="metric"><strong>120</strong><span>units managed in one place</span></div>
-                            <div class="metric"><strong>50%</strong><span>less time spent on rent tracking</span></div>
+                        <div class="case-study-metrics">
+                            <p class="case-study-kicker">Key features</p>
+                            <ul class="check-list">
+                                <li>Separate admin and student portals</li>
+                                <li>Student, course and department records</li>
+                                <li>Grade book with automatic letter grades</li>
+                                <li>Transcript and GPA for each student</li>
+                            </ul>
+                        </div>
+                        <div class="case-study-gallery">
+                            <figure>
+                                <a href="/assets/images/work/sms-manage-students.webp" target="_blank" rel="noopener">
+                                    <img src="/assets/images/work/sms-manage-students.webp" alt="Admin screen for adding and managing student records, with a table of students and their departments" width="1200" height="349" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>Admin view: managing student records</figcaption>
+                            </figure>
+                            <figure>
+                                <a href="/assets/images/work/sms-grade-book.webp" target="_blank" rel="noopener">
+                                    <img src="/assets/images/work/sms-grade-book.webp" alt="Grade book screen for recording scores, with a table of students, courses, scores and letter grades" width="1200" height="514" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>Grade book with automatic letter grades</figcaption>
+                            </figure>
+                            <p class="gallery-note">Screenshots use demo data.</p>
                         </div>
                     </article>
 
