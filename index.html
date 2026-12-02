@@ -1,203 +1,558 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-KE">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meridian Tech — Web, Database, Network & Hardware Solutions</title>
-
-    <!-- Search Engine Optimization -->
-     <meta name="description" content="Practical technology consulting for small businesses and startups. Web development, database systems, network infrastructure, and hardware solutions — Meridian Tech bridges what you have to what you need.">
+    <title>Meridian Tech | IT &amp; Web Consulting in Nairobi and Kiambu, Kenya</title>
+    <meta name="description" content="Meridian Tech is a technology consultancy in Nairobi and Kiambu, Kenya. Web development, database systems, network setup and IT support for small businesses and startups, on-site or remote.">
+    <link rel="canonical" href="https://meridianconsult.tech/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Meridian Tech">
-    <meta property="og:title" content="Meridian Tech — Web, Database, Network & Hardware Solutions">
-    <meta property="og:description" content="Practical technology consulting for small businesses and startups, bridging ideas and innovation.">
-    <meta property="og:image" content="https://meridianconsult.tech/assets/images/logo/meridian-logo.png">
-    <meta property="og:url" content="https://meridianconsult.tech">
+    <meta property="og:locale" content="en_KE">
+    <meta property="og:title" content="Meridian Tech | IT &amp; Web Consulting in Nairobi and Kiambu">
+    <meta property="og:description" content="Web, database, network and hardware solutions for small businesses and startups in Kenya and beyond.">
+    <meta property="og:image" content="https://meridianconsult.tech/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Meridian Tech logo with the text Web, Database, Network, Hardware">
+    <meta property="og:url" content="https://meridianconsult.tech/">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Meridian Tech — Web, Database, Network & Hardware Solutions">
-    <meta name="twitter:description" content="Practical technology consulting for small businesses and startups.">
-    <meta name="twitter:image" content="https://meridianconsult.tech/assets/images/logo/meridian-logo.png">
-    
+    <meta name="twitter:title" content="Meridian Tech | IT &amp; Web Consulting in Nairobi and Kiambu">
+    <meta name="twitter:description" content="Web, database, network and hardware solutions for small businesses and startups in Kenya and beyond.">
+    <meta name="twitter:image" content="https://meridianconsult.tech/assets/images/og-image.png">
+
     <!-- favicon -->
-     <link rel="icon" href="/assets/images/favicon/favicon.ico" sizes="any">
+    <link rel="icon" href="/assets/images/favicon/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/icon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/icon-16.png">
     <link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png">
     <link rel="manifest" href="/assets/images/favicon/site.webmanifest">
-    
-    <!-- Google Fonts -->
+    <meta name="theme-color" content="#FAFAF8">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="/js/main.js" defer></script>
 
-    <!-- JSON-LD Schema -->
-     <script type="application/ld+json">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Meridian Tech",
-      "description": "Practical technology consulting for small businesses and startups — web development, database systems, network infrastructure, and software/hardware solutions.",
-      "url": "https://meridianconsult.tech",
-      "email": "fabianallan@meridianconsult.tech",
-      "image": "https://meridianconsult.tech/assets/images/logo/meridian-logo.png",
-      "slogan": "Bridging Ideas & Innovation"
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://meridianconsult.tech/#business",
+          "name": "Meridian Tech",
+          "alternateName": "Meridian Tech Consulting",
+          "slogan": "Bridging Ideas & Innovation",
+          "description": "Technology consulting for small businesses and startups: web development, database systems, network infrastructure, and software and hardware solutions.",
+          "url": "https://meridianconsult.tech/",
+          "email": "fabianallan@meridianconsult.tech",
+          "logo": "https://meridianconsult.tech/assets/images/logo/meridian-logo.png",
+          "image": "https://meridianconsult.tech/assets/images/og-image.png",
+          "founder": { "@id": "https://meridianconsult.tech/#founder" },
+          "areaServed": [
+            { "@type": "City", "name": "Nairobi" },
+            { "@type": "AdministrativeArea", "name": "Kiambu County" },
+            { "@type": "Country", "name": "Kenya" }
+          ],
+          "knowsAbout": ["Web development", "Database design", "Network infrastructure", "IT support", "Hardware solutions"],
+          "sameAs": [
+            "https://www.linkedin.com/in/fabianallan/",
+            "https://github.com/fabianallan"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Technology consulting services",
+            "itemListElement": [
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Development", "url": "https://meridianconsult.tech/services/web-development" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Database Systems", "url": "https://meridianconsult.tech/services/database-systems" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Network Infrastructure", "url": "https://meridianconsult.tech/services/network-infrastructure" } },
+              { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software & Hardware Solutions", "url": "https://meridianconsult.tech/services/software-hardware" } }
+            ]
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://meridianconsult.tech/#founder",
+          "name": "Fabian Allan",
+          "jobTitle": "Founder and Technology Consultant",
+          "worksFor": { "@id": "https://meridianconsult.tech/#business" },
+          "sameAs": [
+            "https://www.linkedin.com/in/fabianallan/",
+            "https://github.com/fabianallan"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://meridianconsult.tech/#website",
+          "url": "https://meridianconsult.tech/",
+          "name": "Meridian Tech",
+          "publisher": { "@id": "https://meridianconsult.tech/#business" },
+          "inLanguage": "en-KE"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Which areas do you serve?", "acceptedAnswer": { "@type": "Answer", "text": "On-site work in Nairobi and Kiambu. Remote projects anywhere in Kenya and internationally." } },
+            { "@type": "Question", "name": "What size of business do you work with?", "acceptedAnswer": { "@type": "Answer", "text": "Mostly small businesses and startups, as well as established organisations that need specialist help without hiring a full agency." } },
+            { "@type": "Question", "name": "How is a project priced?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing depends on scope. After a first conversation about your needs, you receive a written proposal with the scope, timeline and cost before any work begins." } },
+            { "@type": "Question", "name": "Can you work with systems we already have?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Most projects start with what you already have: an existing website, database, network or set of devices. Meridian Tech improves, extends or migrates it rather than starting from scratch when that is the better option." } },
+            { "@type": "Question", "name": "Do you offer support after a project is finished?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Ongoing maintenance, updates and support can be arranged once a project is delivered." } },
+            { "@type": "Question", "name": "How quickly will I hear back?", "acceptedAnswer": { "@type": "Answer", "text": "Messages sent through the contact form get a reply within one to two working days." } }
+          ]
+        }
+      ]
     }
     </script>
-
 </head>
 <body>
 
-    <div id="splash" class="splash">
-        <img src="assets/images/logo/meridiancoverpage.png" alt="Meridian Tech" class="splash-logo">
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
         <div class="header-inner">
-            <a href="#hero" class="logo-link" aria-label="Meridian Tech home">
-            <img src="assets/images/logo/meridian-logo.png" alt="Meridian Tech" class="logo">
-        </a>
+            <a href="/" class="logo-link" aria-label="Meridian Tech home">
+                <img src="/assets/images/logo/meridian-logo-header.png" alt="Meridian Tech" class="logo" width="480" height="183">
+            </a>
 
-        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-        <nav class="main-nav">
+            <nav class="main-nav" id="main-nav" aria-label="Main">
                 <ul>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/#process">Process</a></li>
+                    <li><a href="/#work">Work</a></li>
+                    <li><a href="/#about">About</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
+                    <li><a href="/#contact" class="btn btn-primary">Start a project</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main>
 
-        <section id="hero">
+    <main id="main">
+
+        <!-- ============ Hero ============ -->
+        <section class="hero" id="top">
             <div class="hero-inner">
-                <p class="eyebrow">Meridian Tech</p>
-                <h1>Bridging Ideas & Innovation</h1>
-                <p class="hero-subtext">Practical technology consulting for small businesses and startups — web, database, network, and hardware solutions built around what you actually need.</p>
-                <a href="#contact" class="btn-primary">Start a project</a>
+                <div class="hero-copy">
+                    <p class="eyebrow">Technology consulting · Nairobi &amp; Kiambu</p>
+                    <h1>Bridging ideas <span class="accent">&amp; innovation</span></h1>
+                    <p class="hero-subtext">Meridian Tech helps small businesses and startups in Kenya get the websites, databases, networks and hardware they actually need, planned clearly and built to last.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+                        <a href="#services" class="btn btn-ghost">Explore services</a>
+                    </div>
+                    <ul class="hero-points">
+                        <li>One point of contact</li>
+                        <li>On-site in Nairobi &amp; Kiambu</li>
+                        <li>Remote across Kenya and abroad</li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+                    <svg viewBox="0 0 480 480" role="presentation" focusable="false">
+                        <circle class="mv-ring" cx="240" cy="240" r="220"/>
+                        <circle class="mv-ring" cx="240" cy="240" r="160"/>
+                        <circle class="mv-ring" cx="240" cy="240" r="100"/>
+                        <circle class="mv-orbit" cx="240" cy="240" r="190"/>
+                        <circle class="mv-orbit reverse" cx="240" cy="240" r="130"/>
+
+                        <!-- connections from the centre to the four practice areas -->
+                        <line class="mv-link" x1="240" y1="250" x2="84" y2="150"/>
+                        <line class="mv-link" x1="240" y1="250" x2="396" y2="150"/>
+                        <line class="mv-link" x1="240" y1="300" x2="96" y2="372"/>
+                        <line class="mv-link" x1="240" y1="300" x2="384" y2="372"/>
+
+                        <!-- the meridian mark from the logo -->
+                        <path class="mv-arc" d="M140 322 Q240 282 340 322"/>
+                        <line class="mv-meridian" x1="240" y1="302" x2="240" y2="170"/>
+                        <g class="mv-dot-group">
+                            <circle class="mv-pulse" cx="240" cy="138" r="14"/>
+                            <circle class="mv-dot" cx="240" cy="138" r="14"/>
+                        </g>
+
+                        <g>
+                            <circle class="mv-node" cx="84" cy="150" r="9"/>
+                            <text class="mv-node-label" x="84" y="128" text-anchor="middle">WEB</text>
+                            <circle class="mv-node" cx="396" cy="150" r="9"/>
+                            <text class="mv-node-label" x="396" y="128" text-anchor="middle">DATA</text>
+                            <circle class="mv-node" cx="96" cy="372" r="9"/>
+                            <text class="mv-node-label" x="96" y="402" text-anchor="middle">NETWORK</text>
+                            <circle class="mv-node" cx="384" cy="372" r="9"/>
+                            <text class="mv-node-label" x="384" y="402" text-anchor="middle">HARDWARE</text>
+                        </g>
+                    </svg>
+                </div>
             </div>
         </section>
 
-        <section id="services">
+        <!-- ============ Facts band ============ -->
+        <section class="facts section-dark" aria-label="At a glance">
+            <div class="facts-inner reveal-stagger">
+                <div class="fact"><strong>4</strong><span>practice areas under one roof</span></div>
+                <div class="fact"><strong>1</strong><span>point of contact, start to finish</span></div>
+                <div class="fact"><strong>Nairobi · Kiambu</strong><span>on-site visits and installs</span></div>
+                <div class="fact"><strong>Remote</strong><span>across Kenya and internationally</span></div>
+            </div>
+        </section>
+
+        <!-- ============ Services ============ -->
+        <section class="section" id="services">
             <div class="section-inner">
-                <h2>What we do</h2>
-                <div class="services-grid">
-                    <div class="service-card">
+                <div class="section-head reveal">
+                    <p class="eyebrow">What we do</p>
+                    <h2>Technology services that fit the way your business works</h2>
+                    <p>Four connected practice areas, so your website, data, network and devices are planned together instead of by four different vendors.</p>
+                </div>
+
+                <div class="services-grid reveal-stagger">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 14l-2 2 2 2M15 14l2 2-2 2"/></svg>
+                        </div>
                         <h3>Web Development</h3>
-                        <p>Custom websites and web apps built for speed, clarity, and real business needs — not templated bloat.</p>
-                    </div>
-                    <div class="service-card">
+                        <p>Fast, custom websites and web apps built for real business needs, not templated bloat.</p>
+                        <ul class="check-list">
+                            <li>Business websites and landing pages</li>
+                            <li>Web apps, portals and dashboards</li>
+                            <li>SEO, speed and accessibility built in</li>
+                        </ul>
+                        <a href="/services/web-development" class="text-link">Web development in detail <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+                        </div>
                         <h3>Database Systems</h3>
-                        <p>Design, migration, and optimization of database systems that scale with you instead of against you.</p>
-                    </div>
-                    <div class="service-card">
+                        <p>Database design, migration and tuning, so your data scales with you instead of against you.</p>
+                        <ul class="check-list">
+                            <li>Schema design for new systems</li>
+                            <li>Spreadsheet-to-database migration</li>
+                            <li>Performance tuning, backups and access control</li>
+                        </ul>
+                        <a href="/services/database-systems" class="text-link">Database systems in detail <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="5" rx="1"/><rect x="2.5" y="16.5" width="6" height="5" rx="1"/><rect x="15.5" y="16.5" width="6" height="5" rx="1"/><path d="M12 7.5v4M5.5 16.5v-2.5h13v2.5"/></svg>
+                        </div>
                         <h3>Network Infrastructure</h3>
-                        <p>Reliable, secure network setups — from small office LANs to remote-access configurations.</p>
-                    </div>
-                    <div class="service-card">
-                        <h3>Software & Hardware Solutions</h3>
-                        <p>Practical fixes and builds across both software and physical infrastructure, matched to your needs and budget.</p>
-                    </div>
+                        <p>Reliable, secure networks, from small office LANs to multi-floor buildings with remote access.</p>
+                        <ul class="check-list">
+                            <li>Office LAN and Wi-Fi design and installation</li>
+                            <li>Staff and guest network separation (VLANs)</li>
+                            <li>Firewalls, VPNs and secure remote access</li>
+                        </ul>
+                        <a href="/services/network-infrastructure" class="text-link">Network infrastructure in detail <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9.5 9.5h5v5h-5zM9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></svg>
+                        </div>
+                        <h3>Software &amp; Hardware Solutions</h3>
+                        <p>Practical fixes and builds across software and physical equipment, matched to your needs and budget.</p>
+                        <ul class="check-list">
+                            <li>Device procurement advice and setup</li>
+                            <li>Software selection, installation and licensing</li>
+                            <li>Troubleshooting, upgrades and maintenance</li>
+                        </ul>
+                        <a href="/services/software-hardware" class="text-link">Software and hardware in detail <span class="arrow" aria-hidden="true">→</span></a>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section id="about">
-            <div class="section-inner about-inner">
-                <div class="about-text">
-                    <h2>Why Consult With Meridian Tech?</h2>
-                    <p>A meridian is the line that marks the midpoint — the reference point everything else is measured against. That's the role Meridian Tech plays for small businesses and startups: We are the intermediary between where you are and the technology you actually need to get where you're going.</p>
-                    <p>I'm Fabian Allan, founder of Meridian Tech.A software developer with hands-on experience across web, database, and infrastructure work. I started Meridian Tech to give small businesses as well as established enterprises direct access to practical, no-nonsense technical expertise — without the overhead of a full agency.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="portfolio">
+        <!-- ============ Process ============ -->
+        <section class="section section-dark" id="process">
             <div class="section-inner">
-                <h2>Selected work</h2>
+                <div class="section-head reveal">
+                    <p class="eyebrow">How we work</p>
+                    <h2>A clear path from first call to finished system</h2>
+                    <p>Every project follows the same four steps, so you always know what is happening, what it costs and what comes next.</p>
+                </div>
+
+                <ol class="process-steps reveal-stagger">
+                    <li class="process-step">
+                        <h3>Discover</h3>
+                        <p>We talk through your goals, what you already have and what is getting in the way.</p>
+                    </li>
+                    <li class="process-step">
+                        <h3>Plan</h3>
+                        <p>You get a written proposal with scope, timeline and cost, so there are no surprises.</p>
+                    </li>
+                    <li class="process-step">
+                        <h3>Build</h3>
+                        <p>The work is delivered in stages, with regular check-ins and a chance to review as it takes shape.</p>
+                    </li>
+                    <li class="process-step">
+                        <h3>Support</h3>
+                        <p>Handover, training and documentation, with ongoing maintenance available when you need it.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ Work ============ -->
+        <section class="section section-tint" id="work">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Selected work</p>
+                    <h2>Projects across web, data and networking</h2>
+                    <!-- PLACEHOLDER: remove this note once every sample figure below is replaced with real results. -->
+                    <p>Figures marked <span class="sample-badge">Sample</span> are illustrative placeholders and will be replaced with measured results.</p>
+                </div>
+
                 <div class="portfolio-list">
 
-                    <article class="case-study">
-                        <div class="case-study-header">
+                    <article class="case-study reveal">
+                        <div class="case-study-body">
+                            <p class="case-study-kicker">Database &amp; web · Education</p>
                             <h3>Student Management System</h3>
+                            <dl>
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>A university needed one reliable place for student records, which were spread across separate files and slow to report on.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Designed a relational database for students, courses, enrolments and results, then built a web interface and PHP backend with role-based access for staff.</dd>
+                                </div>
+                                <div>
+                                    <dt>Outcome</dt>
+                                    <dd>Records now live in a single system with consistent data, and staff can look up students and produce reports from the browser.</dd>
+                                </div>
+                            </dl>
                             <div class="case-study-tags">
-                                <span>HTML</span>
-                                <span>JavaScript</span>
-                                <span>CSS</span>
-                                <span>PHP</span>
-                                <span>MySQL</span>
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
                             </div>
                         </div>
-                        <p>Designed and built a web-based relational database and backend for a university's student information system.</p>
+                        <!-- PLACEHOLDER: sample metrics, replace with real figures -->
+                        <div class="case-study-metrics" data-sample="true">
+                            <span class="sample-badge">Sample</span>
+                            <div class="metric"><strong>3,000+</strong><span>student records migrated</span></div>
+                            <div class="metric"><strong>60%</strong><span>less time to produce term reports</span></div>
+                        </div>
                     </article>
 
-                    <article class="case-study">
-                        <div class="case-study-header">
+                    <article class="case-study reveal">
+                        <div class="case-study-body">
+                            <p class="case-study-kicker">Network infrastructure · Commercial building</p>
                             <h3>Enterprise Building Network Setup</h3>
+                            <dl>
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>A 10-storey office building needed a network that kept staff and visitors apart, covered every floor with Wi-Fi and let each office work remotely.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Planned and configured a segmented LAN with separate VLANs for staff and guest traffic, secured Wi-Fi access and remote access for each office.</dd>
+                                </div>
+                                <div>
+                                    <dt>Outcome</dt>
+                                    <dd>Guest devices can no longer reach staff systems, and each tenant office has its own secure access from outside the building.</dd>
+                                </div>
+                            </dl>
                             <div class="case-study-tags">
-                                <span>Networking</span>
-                                <span>Security</span>
+                                <span>Networking</span><span>VLANs</span><span>Wi-Fi</span><span>Remote access</span><span>Security</span>
                             </div>
                         </div>
-                        <p>Planned and configured a segmented office LAN for a 10 storey office building — separate VLANs for staff and guest traffic, secured Wi-Fi access, and remote access for each office.</p>
+                        <div class="case-study-metrics">
+                            <div class="metric"><strong>10</strong><span>floors connected</span></div>
+                            <!-- PLACEHOLDER: sample metric, replace with a real figure -->
+                            <div class="metric" data-sample="true"><span class="sample-badge">Sample</span><strong>99.9%</strong><span>network uptime in the first year</span></div>
+                        </div>
                     </article>
 
-                    <article class="case-study">
-                        <div class="case-study-header">
-                            <h3>Web based Property Management System</h3>
+                    <article class="case-study reveal">
+                        <div class="case-study-body">
+                            <p class="case-study-kicker">Web application · Real estate</p>
+                            <h3>Web-Based Property Management System</h3>
+                            <dl>
+                                <div>
+                                    <dt>Challenge</dt>
+                                    <dd>A real estate agency was tracking properties, tenants and rent payments by hand, which made it hard to see what was owed and what was vacant.</dd>
+                                </div>
+                                <div>
+                                    <dt>Approach</dt>
+                                    <dd>Built a responsive web application with a PHP and MySQL backend for listings, tenants, leases and rent tracking, usable from office computers and phones.</dd>
+                                </div>
+                                <div>
+                                    <dt>Outcome</dt>
+                                    <dd>The agency manages its portfolio from one dashboard, with vacancies and outstanding rent visible at a glance.</dd>
+                                </div>
+                            </dl>
                             <div class="case-study-tags">
-                                <span>PHP</span>
-                                <span>MySQL</span>
-                                <span>JavaScript</span>
+                                <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Responsive design</span>
                             </div>
                         </div>
-                        <p>Built a web-based property management system for a real estate agency, featuring a responsive frontend and a robust backend powered by PHP and MySQL.</p>
+                        <!-- PLACEHOLDER: sample metrics, replace with real figures -->
+                        <div class="case-study-metrics" data-sample="true">
+                            <span class="sample-badge">Sample</span>
+                            <div class="metric"><strong>120</strong><span>units managed in one place</span></div>
+                            <div class="metric"><strong>50%</strong><span>less time spent on rent tracking</span></div>
+                        </div>
                     </article>
 
                 </div>
             </div>
         </section>
 
-        <section id="contact">
-            <div class="section-inner contact-inner">
-                <h2>Let's talk</h2>
-                <p class="contact-intro">Have a project in mind? Reach out and I'll get back to you within a day or two.</p>
+        <!-- ============ About ============ -->
+        <section class="section" id="about">
+            <div class="section-inner about-grid">
+                <div class="about-text reveal">
+                    <p class="eyebrow">About</p>
+                    <h2>Why consult with Meridian Tech?</h2>
+                    <p>A meridian is the line that marks the midpoint: the reference point everything else is measured against. That is the role Meridian Tech plays for small businesses and startups. We sit between where you are today and the technology you need to get where you are going.</p>
+                    <p>I'm Fabian Allan, founder of Meridian Tech. I'm a software developer with hands-on experience across web, database and infrastructure work. I started Meridian Tech to give small businesses, as well as established organisations, direct access to practical, no-nonsense technical expertise without the overhead of a full agency.</p>
+                    <p>Based in Kenya, I work on-site with clients in Nairobi and Kiambu and remotely with clients across the country and abroad.</p>
+                </div>
 
-                <form action="https://formspree.io/f/xdenddzj" method="POST" class="contact-form">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
+                <div class="values reveal-stagger">
+                    <div class="value">
+                        <h3>Plain language</h3>
+                        <p>You get clear explanations and honest recommendations, not jargon or upselling.</p>
                     </div>
-
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
+                    <div class="value">
+                        <h3>Built around your needs</h3>
+                        <p>Solutions sized to your business and budget, using what you already have where it makes sense.</p>
                     </div>
-
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
+                    <div class="value">
+                        <h3>Security by default</h3>
+                        <p>Access control, backups and safe configuration are part of every job, not an extra.</p>
                     </div>
+                    <div class="value">
+                        <h3>Here after launch</h3>
+                        <p>Documentation, training and ongoing support so you are never left guessing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                    <button type="submit" class="btn-primary">Send message</button>
-                </form>
+        <!-- ============ FAQ ============ -->
+        <section class="section section-tint" id="faq">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Common questions</h2>
+                </div>
 
-                <h2>Or Connect with Me</h2>
-                <p class="contact-fallback">Email directly: <a href="mailto:fabianallan@meridianconsult.tech">fabianallan@meridianconsult.tech</a></p>
-                <p class="contact-fallback">LinkedIn: <a href="https://www.linkedin.com/in/fabianallan/" target="_blank" rel="noopener noreferrer">linkedin.com/in/fabianallan</a></p>
-                <p class="contact-fallback">GitHub: <a href="https://github.com/fabianallan" target="_blank" rel="noopener noreferrer">github.com/fabianallan</a></p>
+                <div class="faq-list reveal-stagger">
+                    <details>
+                        <summary>Which areas do you serve?</summary>
+                        <p>On-site work in Nairobi and Kiambu. Remote projects anywhere in Kenya and internationally.</p>
+                    </details>
+                    <details>
+                        <summary>What size of business do you work with?</summary>
+                        <p>Mostly small businesses and startups, as well as established organisations that need specialist help without hiring a full agency.</p>
+                    </details>
+                    <details>
+                        <summary>How is a project priced?</summary>
+                        <p>Pricing depends on scope. After a first conversation about your needs, you receive a written proposal with the scope, timeline and cost before any work begins.</p>
+                    </details>
+                    <details>
+                        <summary>Can you work with systems we already have?</summary>
+                        <p>Yes. Most projects start with what you already have: an existing website, database, network or set of devices. Meridian Tech improves, extends or migrates it rather than starting from scratch when that is the better option.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer support after a project is finished?</summary>
+                        <p>Yes. Ongoing maintenance, updates and support can be arranged once a project is delivered.</p>
+                    </details>
+                    <details>
+                        <summary>How quickly will I hear back?</summary>
+                        <p>Messages sent through the contact form get a reply within one to two working days.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ Contact ============ -->
+        <section class="section" id="contact">
+            <div class="section-inner">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Let's talk about your project</h2>
+                    <p>Tell me a little about what you need and I'll get back to you within one to two working days.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <form action="https://formspree.io/f/xdenddzj" method="POST" class="contact-form reveal">
+                        <input type="hidden" name="_subject" value="New enquiry from meridianconsult.tech">
+
+                        <!-- Spam honeypot: people never see this field, bots fill it in and Formspree discards the message -->
+                        <div class="hp-field" aria-hidden="true">
+                            <label for="website">Leave this field empty</label>
+                            <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" autocomplete="name" maxlength="100" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" autocomplete="email" maxlength="150" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">What do you need help with?</label>
+                            <select id="service" name="service">
+                                <option value="Not sure yet">Not sure yet</option>
+                                <option value="Web development">Web development</option>
+                                <option value="Database systems">Database systems</option>
+                                <option value="Network infrastructure">Network infrastructure</option>
+                                <option value="Software and hardware">Software and hardware</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" maxlength="5000" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send message <span class="arrow" aria-hidden="true">→</span></button>
+                        <p class="form-note">Your details are only used to reply to your enquiry.</p>
+                    </form>
+
+                    <aside class="contact-aside reveal-stagger" aria-label="Other ways to reach Meridian Tech">
+                        <div class="contact-card">
+                            <h3>Email</h3>
+                            <a href="mailto:fabianallan@meridianconsult.tech">fabianallan@meridianconsult.tech</a>
+                        </div>
+                        <div class="contact-card">
+                            <h3>LinkedIn</h3>
+                            <a href="https://www.linkedin.com/in/fabianallan/" target="_blank" rel="noopener noreferrer">linkedin.com/in/fabianallan</a>
+                        </div>
+                        <div class="contact-card">
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/fabianallan" target="_blank" rel="noopener noreferrer">github.com/fabianallan</a>
+                        </div>
+                        <div class="contact-card">
+                            <h3>Service area</h3>
+                            <p>On-site in Nairobi and Kiambu. Remote across Kenya and internationally.</p>
+                        </div>
+                    </aside>
+                </div>
             </div>
         </section>
 
@@ -205,11 +560,33 @@
 
     <footer class="site-footer">
         <div class="footer-inner">
-            <p>&copy; 2026 Meridian Tech. All rights reserved.</p>
-            <p>fabianallan@meridianconsult.tech</p>
+            <div class="footer-brand">
+                <strong>Meridian Tech</strong>
+                <p>Practical technology consulting for small businesses and startups in Nairobi, Kiambu and beyond.</p>
+            </div>
+            <nav aria-label="Services">
+                <h2>Services</h2>
+                <ul>
+                    <li><a href="/services/web-development">Web Development</a></li>
+                    <li><a href="/services/database-systems">Database Systems</a></li>
+                    <li><a href="/services/network-infrastructure">Network Infrastructure</a></li>
+                    <li><a href="/services/software-hardware">Software &amp; Hardware</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="/#contact">Send a message</a></li>
+                    <li><a href="mailto:fabianallan@meridianconsult.tech">Email</a></li>
+                    <li><a href="https://www.linkedin.com/in/fabianallan/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/fabianallan" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span data-year>2026</span> Meridian Tech. All rights reserved.</p>
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
 </body>
 </html>
