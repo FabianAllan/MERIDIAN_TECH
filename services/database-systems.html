@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Design &amp; Migration in Kenya | Meridian Tech</title>
+    <meta name="description" content="Database design, migration from spreadsheets, performance tuning and backups for businesses in Nairobi, Kiambu and across Kenya. MySQL, PostgreSQL and more.">
+    <link rel="canonical" href="https://meridianconsult.tech/services/database-systems">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Meridian Tech">
+    <meta property="og:locale" content="en_KE">
+    <meta property="og:title" content="Database Design &amp; Migration in Kenya | Meridian Tech">
+    <meta property="og:description" content="Database design, migration from spreadsheets, performance tuning and backups for businesses in Nairobi, Kiambu and across Kenya. MySQL, PostgreSQL and more.">
+    <meta property="og:image" content="https://meridianconsult.tech/assets/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://meridianconsult.tech/services/database-systems">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Database Design &amp; Migration in Kenya | Meridian Tech">
+    <meta name="twitter:description" content="Database design, migration from spreadsheets, performance tuning and backups for businesses in Nairobi, Kiambu and across Kenya. MySQL, PostgreSQL and more.">
+    <meta name="twitter:image" content="https://meridianconsult.tech/assets/images/og-image.png">
+
+    <!-- favicon -->
+    <link rel="icon" href="/assets/images/favicon/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon/icon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon/icon-16.png">
+    <link rel="apple-touch-icon" href="/assets/images/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="/assets/images/favicon/site.webmanifest">
+    <meta name="theme-color" content="#FAFAF8">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script src="/js/main.js" defer></script>
+
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Database Systems",
+      "serviceType": "Database Systems",
+      "description": "Database design, migration from spreadsheets, performance tuning and backups for businesses in Nairobi, Kiambu and across Kenya. MySQL, PostgreSQL and more.",
+      "url": "https://meridianconsult.tech/services/database-systems",
+      "provider": {
+        "@type": "ProfessionalService",
+        "@id": "https://meridianconsult.tech/#business",
+        "name": "Meridian Tech",
+        "url": "https://meridianconsult.tech/"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Nairobi"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Kiambu County"
+        },
+        {
+          "@type": "Country",
+          "name": "Kenya"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://meridianconsult.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://meridianconsult.tech/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Database Systems",
+          "item": "https://meridianconsult.tech/services/database-systems"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which databases do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mainly relational databases such as MySQL, MariaDB and PostgreSQL, which suit most small and mid-sized business systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will we lose data during a migration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Migrations are tested on a copy first, and records are checked against the original before the switch, so the old data stays available until the new system is confirmed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work on a database someone else built?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Many projects start by reviewing and improving an existing database rather than replacing it."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="/" class="logo-link" aria-label="Meridian Tech home">
+                <img src="/assets/images/logo/meridian-logo-header.png" alt="Meridian Tech" class="logo" width="480" height="183">
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main">
+                <ul>
+                    <li><a href="/#services">Services</a></li>
+                    <li><a href="/#process">Process</a></li>
+                    <li><a href="/#work">Work</a></li>
+                    <li><a href="/#about">About</a></li>
+                    <li><a href="/#faq">FAQ</a></li>
+                    <li><a href="/#contact" class="btn btn-primary">Start a project</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="section-inner">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <ol>
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/#services">Services</a></li>
+                        <li aria-current="page">Database Systems</li>
+                    </ol>
+                </nav>
+                <p class="eyebrow">Database Systems</p>
+                <h1>Databases that scale with you, not against you</h1>
+                <p>Design, migration and optimisation of database systems for businesses in Nairobi, Kiambu and beyond. Get your data out of scattered spreadsheets and into something reliable, secure and fast.</p>
+                <a href="/#contact" class="btn btn-primary">Talk about your project <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="prose">
+                <h2 class="reveal">Sound familiar?</h2>
+                <ul class="check-list reveal">
+                    <li>Important records live in spreadsheets that several people edit at once.</li>
+                    <li>Reports take hours to put together by hand.</li>
+                    <li>Your application slows down as the amount of data grows.</li>
+                    <li>You&#x27;re not sure your data is backed up, or who can access it.</li>
+                </ul>
+
+                <h2 class="reveal">What's included</h2>
+                <div class="feature-grid reveal-stagger">
+                    <div class="feature">
+                        <h3>Database design</h3>
+                        <p>Well-structured schemas for new systems, designed around how your business actually uses the data.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Spreadsheet migration</h3>
+                        <p>Moving data from Excel, Google Sheets or older systems into a proper database, cleaned and checked.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Performance tuning</h3>
+                        <p>Finding slow queries, adding the right indexes and fixing structural problems.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Backups and recovery</h3>
+                        <p>Automated backups and a tested plan for restoring data if something goes wrong.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Access control</h3>
+                        <p>Making sure each person and application can see only the data it needs.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Reporting</h3>
+                        <p>Queries, views and simple dashboards that answer the questions you ask every week.</p>
+                    </div>
+                </div>
+
+                <h2 class="reveal">What you get</h2>
+                <ul class="check-list reveal">
+                    <li>An assessment of your current data and how it is used</li>
+                    <li>A documented database design you can share with future developers</li>
+                    <li>Migration with validation checks so nothing is lost</li>
+                    <li>Backup schedule and restore procedure</li>
+                    <li>Handover notes covering users, permissions and maintenance</li>
+                </ul>
+
+                <h2>Related project</h2>
+                <div class="feature">
+                    <h3>Student Management System</h3>
+                    <p>A relational database and web backend for a university&#x27;s student records. <a href="/#work">Read the case study</a>.</p>
+                </div>
+
+                <h2 class="reveal">Questions</h2>
+                <div class="faq-list reveal-stagger">
+                    <details>
+                        <summary>Which databases do you work with?</summary>
+                        <p>Mainly relational databases such as MySQL, MariaDB and PostgreSQL, which suit most small and mid-sized business systems.</p>
+                    </details>
+                    <details>
+                        <summary>Will we lose data during a migration?</summary>
+                        <p>Migrations are tested on a copy first, and records are checked against the original before the switch, so the old data stays available until the new system is confirmed.</p>
+                    </details>
+                    <details>
+                        <summary>Can you work on a database someone else built?</summary>
+                        <p>Yes. Many projects start by reviewing and improving an existing database rather than replacing it.</p>
+                    </details>
+                </div>
+
+                <h2 class="reveal">Other services</h2>
+                <div class="other-services reveal-stagger">
+                    <a href="/services/web-development">Web Development <span aria-hidden="true">→</span></a>
+                    <a href="/services/network-infrastructure">Network Infrastructure <span aria-hidden="true">→</span></a>
+                    <a href="/services/software-hardware">Software &amp; Hardware Solutions <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark cta-band">
+            <div class="section-inner reveal">
+                <h2>Ready to get started?</h2>
+                <p>Tell me what you need and you'll hear back within one to two working days.</p>
+                <a href="/#contact" class="btn btn-primary">Start a project <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>Meridian Tech</strong>
+                <p>Practical technology consulting for small businesses and startups in Nairobi, Kiambu and beyond.</p>
+            </div>
+            <nav aria-label="Services">
+                <h2>Services</h2>
+                <ul>
+                    <li><a href="/services/web-development">Web Development</a></li>
+                    <li><a href="/services/database-systems">Database Systems</a></li>
+                    <li><a href="/services/network-infrastructure">Network Infrastructure</a></li>
+                    <li><a href="/services/software-hardware">Software &amp; Hardware</a></li>
+                </ul>
+            </nav>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="/#contact">Send a message</a></li>
+                    <li><a href="mailto:fabianallan@meridianconsult.tech">Email</a></li>
+                    <li><a href="https://www.linkedin.com/in/fabianallan/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/fabianallan" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span data-year>2026</span> Meridian Tech. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
