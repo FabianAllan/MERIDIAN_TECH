@@ -74,3 +74,17 @@ document.addEventListener('DOMContentLoaded', () => {
         el.textContent = new Date().getFullYear();
     });
 });
+
+// When a case study is collapsed, scroll back to its title if it is now
+// above the screen, so readers on phones aren't left far down the page.
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.case-study-more').forEach(details => {
+        details.addEventListener('toggle', () => {
+            if (details.open) return;
+            const article = details.closest('.case-study');
+            if (article && article.getBoundingClientRect().top < 0) {
+                article.scrollIntoView({ block: 'start' });
+            }
+        });
+    });
+});

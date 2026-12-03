@@ -322,141 +322,165 @@
                 <div class="portfolio-list">
 
                     <article class="case-study reveal">
-                        <div class="case-study-body">
+                        <div class="case-study-summary">
                             <p class="case-study-kicker">Web application · Real estate</p>
                             <h3>Property Management System with M-Pesa Payments</h3>
-                            <dl>
-                                <div>
-                                    <dt>Challenge</dt>
-                                    <dd>A real estate agency was tracking properties, tenants and rent by hand. Payments came in through M-Pesa and the bank, and someone had to match each one to the right tenant, chase arrears and work out late penalties.</dd>
-                                </div>
-                                <div>
-                                    <dt>Approach</dt>
-                                    <dd>Built a web application covering properties, units, tenants, leases, utility billing and payments. It integrates with M-Pesa and Equity Bank's Jenga API to receive payments automatically, reads payment SMS messages, and matches each payment to a tenant by account reference, house number or phone number. Anything it can't match with confidence is held for a person to review instead of being guessed.</dd>
-                                </div>
-                                <div>
-                                    <dt>Outcome</dt>
-                                    <dd>Rent, utility charges and penalties are generated on schedule. Tenants get SMS and email reminders, arrears statements and receipts come out of the system, and the dashboard shows occupancy, collections and outstanding balances at a glance.</dd>
-                                </div>
-                            </dl>
+                            <p class="case-study-lede">A web app that collects rent through M-Pesa and the bank, matches every payment to the right tenant, and handles utilities, penalties and reminders automatically.</p>
                             <div class="case-study-tags">
                                 <span>PHP</span><span>MySQL</span><span>M-Pesa C2B</span><span>Jenga API</span><span>SMS &amp; email</span><span>Cron automation</span>
                             </div>
                         </div>
-                        <div class="case-study-metrics">
-                            <p class="case-study-kicker">Key features</p>
-                            <ul class="check-list">
-                                <li>Automatic M-Pesa and bank payment capture</li>
-                                <li>Payment matching with duplicate detection</li>
-                                <li>Monthly rent and utility charges (water, electricity, internet)</li>
-                                <li>Late penalties and arrears statements</li>
-                                <li>Rent and lease renewal reminders</li>
-                                <li>Role-based logins, CSRF protection and automated backups</li>
-                            </ul>
-                        </div>
-                        <div class="case-study-gallery">
-                            <figure>
-                                <a href="/assets/images/work/pms-dashboard.webp" target="_blank" rel="noopener">
-                                    <img src="/assets/images/work/pms-dashboard.webp" alt="Property management dashboard showing active properties, occupied units, tenants, outstanding arrears, unallocated payments and vacant units" width="1200" height="423" loading="lazy" decoding="async">
-                                </a>
-                                <figcaption>Dashboard: occupancy, arrears and unallocated payments at a glance</figcaption>
-                            </figure>
-                            <figure>
-                                <a href="/assets/images/work/pms-payments.webp" target="_blank" rel="noopener">
-                                    <img src="/assets/images/work/pms-payments.webp" alt="Payments screen listing M-Pesa paybill payments with their allocation status, filters, quick capture and duplicate attempt tools" width="1200" height="706" loading="lazy" decoding="async">
-                                </a>
-                                <figcaption>Payments: M-Pesa receipts matched to tenants, with unmatched ones flagged</figcaption>
-                            </figure>
-                            <p class="gallery-note">Client name and tenant names hidden.</p>
-                        </div>
+                        <details class="case-study-more">
+                            <summary><span class="when-closed">More details</span><span class="when-open">Show less</span></summary>
+                            <div class="case-study-detail">
+                                <div class="case-study-body">
+                                <dl>
+                                    <div>
+                                        <dt>Challenge</dt>
+                                        <dd>A real estate agency was tracking properties, tenants and rent by hand. Payments came in through M-Pesa and the bank, and someone had to match each one to the right tenant, chase arrears and work out late penalties.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Approach</dt>
+                                        <dd>Built a web application covering properties, units, tenants, leases, utility billing and payments. It integrates with M-Pesa and Equity Bank's Jenga API to receive payments automatically, reads payment SMS messages, and matches each payment to a tenant by account reference, house number or phone number. Anything it can't match with confidence is held for a person to review instead of being guessed.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Outcome</dt>
+                                        <dd>Rent, utility charges and penalties are generated on schedule. Tenants get SMS and email reminders, arrears statements and receipts come out of the system, and the dashboard shows occupancy, collections and outstanding balances at a glance.</dd>
+                                    </div>
+                                </dl>
+                                </div>
+                                <div class="case-study-metrics">
+                                    <p class="case-study-kicker">Key features</p>
+                                    <ul class="check-list">
+                                        <li>Automatic M-Pesa and bank payment capture</li>
+                                        <li>Payment matching with duplicate detection</li>
+                                        <li>Monthly rent and utility charges (water, electricity, internet)</li>
+                                        <li>Late penalties and arrears statements</li>
+                                        <li>Rent and lease renewal reminders</li>
+                                        <li>Role-based logins, CSRF protection and automated backups</li>
+                                    </ul>
+                                </div>
+                                <div class="case-study-gallery">
+                                    <figure>
+                                        <a href="/assets/images/work/pms-dashboard.webp" target="_blank" rel="noopener">
+                                            <img src="/assets/images/work/pms-dashboard.webp" alt="Property management dashboard showing active properties, occupied units, tenants, outstanding arrears, unallocated payments and vacant units" width="1200" height="423" loading="lazy" decoding="async">
+                                        </a>
+                                        <figcaption>Dashboard: occupancy, arrears and unallocated payments at a glance</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <a href="/assets/images/work/pms-payments.webp" target="_blank" rel="noopener">
+                                            <img src="/assets/images/work/pms-payments.webp" alt="Payments screen listing M-Pesa paybill payments with their allocation status, filters, quick capture and duplicate attempt tools" width="1200" height="706" loading="lazy" decoding="async">
+                                        </a>
+                                        <figcaption>Payments: M-Pesa receipts matched to tenants, with unmatched ones flagged</figcaption>
+                                    </figure>
+                                    <p class="gallery-note">Client name and tenant names hidden.</p>
+                                </div>
+                            </div>
+                        </details>
                     </article>
 
                     <article class="case-study reveal">
-                        <div class="case-study-body">
+                        <div class="case-study-summary">
                             <p class="case-study-kicker">Network infrastructure · Commercial building</p>
                             <h3>Enterprise Building Network Setup</h3>
-                            <dl>
-                                <div>
-                                    <dt>Challenge</dt>
-                                    <dd>A 10-storey office building needed a network that kept staff and visitors apart, covered every floor with Wi-Fi and let each office work remotely.</dd>
-                                </div>
-                                <div>
-                                    <dt>Approach</dt>
-                                    <dd>Planned and configured a segmented LAN with separate VLANs for staff and guest traffic, secured Wi-Fi access and remote access for each office.</dd>
-                                </div>
-                                <div>
-                                    <dt>Outcome</dt>
-                                    <dd>Guest devices can no longer reach staff systems, and each tenant office has its own secure access from outside the building.</dd>
-                                </div>
-                            </dl>
+                            <p class="case-study-lede">A segmented network for a 10-storey office building, with separate staff and guest traffic, Wi-Fi on every floor and secure remote access.</p>
                             <div class="case-study-tags">
                                 <span>Networking</span><span>VLANs</span><span>Wi-Fi</span><span>Remote access</span><span>Security</span>
                             </div>
                         </div>
-                        <div class="case-study-metrics">
-                            <div class="metric"><strong>10</strong><span>floors connected</span></div>
-                            <div class="metric"><strong>2</strong><span>separate networks for staff and guests</span></div>
-                        </div>
-                        <!-- PLACEHOLDER: illustrations standing in for real photos of the building and server rack. Replace both files and update the alt text and captions. -->
-                        <div class="case-study-gallery">
-                            <figure>
-                                <img src="/assets/images/work/placeholder-building.svg" alt="Illustration of a 10-storey office building with a network connection on every floor" width="1200" height="750" loading="lazy" decoding="async">
-                                <figcaption>The building: every floor connected to one backbone</figcaption>
-                            </figure>
-                            <figure>
-                                <img src="/assets/images/work/placeholder-server-rack.svg" alt="Illustration of a network rack with switches, patch panels, a router, a firewall and servers" width="1200" height="750" loading="lazy" decoding="async">
-                                <figcaption>The rack: switches, patch panels, firewall and servers</figcaption>
-                            </figure>
-                            <p class="gallery-note">Illustrations. Photos of the site coming soon.</p>
-                        </div>
+                        <details class="case-study-more">
+                            <summary><span class="when-closed">More details</span><span class="when-open">Show less</span></summary>
+                            <div class="case-study-detail">
+                                <div class="case-study-body">
+                                <dl>
+                                    <div>
+                                        <dt>Challenge</dt>
+                                        <dd>A 10-storey office building needed a network that kept staff and visitors apart, covered every floor with Wi-Fi and let each office work remotely.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Approach</dt>
+                                        <dd>Planned and configured a segmented LAN with separate VLANs for staff and guest traffic, secured Wi-Fi access and remote access for each office.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Outcome</dt>
+                                        <dd>Guest devices can no longer reach staff systems, and each tenant office has its own secure access from outside the building.</dd>
+                                    </div>
+                                </dl>
+                                </div>
+                                <div class="case-study-metrics">
+                                    <div class="metric"><strong>10</strong><span>floors connected</span></div>
+                                    <div class="metric"><strong>2</strong><span>separate networks for staff and guests</span></div>
+                                </div>
+                                <!-- PLACEHOLDER: illustrations standing in for real photos of the building and server rack. Replace both files and update the alt text and captions. -->
+                                <div class="case-study-gallery">
+                                    <figure>
+                                        <img src="/assets/images/work/placeholder-building.svg" alt="Illustration of a 10-storey office building with a network connection on every floor" width="1200" height="750" loading="lazy" decoding="async">
+                                        <figcaption>The building: every floor connected to one backbone</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <img src="/assets/images/work/placeholder-server-rack.svg" alt="Illustration of a network rack with switches, patch panels, a router, a firewall and servers" width="1200" height="750" loading="lazy" decoding="async">
+                                        <figcaption>The rack: switches, patch panels, firewall and servers</figcaption>
+                                    </figure>
+                                    <p class="gallery-note">Illustrations. Photos of the site coming soon.</p>
+                                </div>
+                            </div>
+                        </details>
                     </article>
 
                     <article class="case-study reveal">
-                        <div class="case-study-body">
+                        <div class="case-study-summary">
                             <p class="case-study-kicker">Database &amp; web · Academic project</p>
                             <h3>Student Management System</h3>
-                            <dl>
-                                <div>
-                                    <dt>Challenge</dt>
-                                    <dd>As a research project for a computer science course at Kenya Methodist University, the goal was to replace scattered student records with one system that staff and students could both use.</dd>
-                                </div>
-                                <div>
-                                    <dt>Approach</dt>
-                                    <dd>Designed a relational database for departments, students, courses and grades, then built a PHP web application with separate admin and student logins.</dd>
-                                </div>
-                                <div>
-                                    <dt>Outcome</dt>
-                                    <dd>Administrators manage students, courses and a grade book from one dashboard. Students sign in to a portal to see their transcript and GPA, which is calculated automatically.</dd>
-                                </div>
-                            </dl>
+                            <p class="case-study-lede">An academic project at Kenya Methodist University: a student records system with separate admin and student portals, a grade book and automatic GPA.</p>
                             <div class="case-study-tags">
                                 <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span>
                             </div>
                         </div>
-                        <div class="case-study-metrics">
-                            <p class="case-study-kicker">Key features</p>
-                            <ul class="check-list">
-                                <li>Separate admin and student portals</li>
-                                <li>Student, course and department records</li>
-                                <li>Grade book with automatic letter grades</li>
-                                <li>Transcript and GPA for each student</li>
-                            </ul>
-                        </div>
-                        <div class="case-study-gallery">
-                            <figure>
-                                <a href="/assets/images/work/sms-manage-students.webp" target="_blank" rel="noopener">
-                                    <img src="/assets/images/work/sms-manage-students.webp" alt="Admin screen for adding and managing student records, with a table of students and their departments" width="1200" height="349" loading="lazy" decoding="async">
-                                </a>
-                                <figcaption>Admin view: managing student records</figcaption>
-                            </figure>
-                            <figure>
-                                <a href="/assets/images/work/sms-grade-book.webp" target="_blank" rel="noopener">
-                                    <img src="/assets/images/work/sms-grade-book.webp" alt="Grade book screen for recording scores, with a table of students, courses, scores and letter grades" width="1200" height="514" loading="lazy" decoding="async">
-                                </a>
-                                <figcaption>Grade book with automatic letter grades</figcaption>
-                            </figure>
-                            <p class="gallery-note">Screenshots use demo data.</p>
-                        </div>
+                        <details class="case-study-more">
+                            <summary><span class="when-closed">More details</span><span class="when-open">Show less</span></summary>
+                            <div class="case-study-detail">
+                                <div class="case-study-body">
+                                <dl>
+                                    <div>
+                                        <dt>Challenge</dt>
+                                        <dd>As a research project for a computer science course at Kenya Methodist University, the goal was to replace scattered student records with one system that staff and students could both use.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Approach</dt>
+                                        <dd>Designed a relational database for departments, students, courses and grades, then built a PHP web application with separate admin and student logins.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Outcome</dt>
+                                        <dd>Administrators manage students, courses and a grade book from one dashboard. Students sign in to a portal to see their transcript and GPA, which is calculated automatically.</dd>
+                                    </div>
+                                </dl>
+                                </div>
+                                <div class="case-study-metrics">
+                                    <p class="case-study-kicker">Key features</p>
+                                    <ul class="check-list">
+                                        <li>Separate admin and student portals</li>
+                                        <li>Student, course and department records</li>
+                                        <li>Grade book with automatic letter grades</li>
+                                        <li>Transcript and GPA for each student</li>
+                                    </ul>
+                                </div>
+                                <div class="case-study-gallery">
+                                    <figure>
+                                        <a href="/assets/images/work/sms-manage-students.webp" target="_blank" rel="noopener">
+                                            <img src="/assets/images/work/sms-manage-students.webp" alt="Admin screen for adding and managing student records, with a table of students and their departments" width="1200" height="349" loading="lazy" decoding="async">
+                                        </a>
+                                        <figcaption>Admin view: managing student records</figcaption>
+                                    </figure>
+                                    <figure>
+                                        <a href="/assets/images/work/sms-grade-book.webp" target="_blank" rel="noopener">
+                                            <img src="/assets/images/work/sms-grade-book.webp" alt="Grade book screen for recording scores, with a table of students, courses, scores and letter grades" width="1200" height="514" loading="lazy" decoding="async">
+                                        </a>
+                                        <figcaption>Grade book with automatic letter grades</figcaption>
+                                    </figure>
+                                    <p class="gallery-note">Screenshots use demo data.</p>
+                                </div>
+                            </div>
+                        </details>
                     </article>
 
                 </div>
