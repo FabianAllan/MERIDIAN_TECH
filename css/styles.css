@@ -1465,3 +1465,94 @@ p a,
         grid-template-columns: 1fr;
     }
 }
+
+/* Collapsible case studies: summary always visible, details on demand */
+.case-study {
+    display: block;
+}
+
+.case-study-summary h3 {
+    margin-bottom: var(--space-xs);
+}
+
+.case-study-lede {
+    color: var(--color-slate);
+    max-width: 70ch;
+}
+
+.case-study-summary .case-study-tags {
+    margin-top: var(--space-sm);
+}
+
+.case-study-more {
+    margin-top: var(--space-sm);
+}
+
+.case-study-more > summary {
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--color-cyan-ink);
+    padding: 0.45rem 1rem;
+    border: 1px solid var(--color-line);
+    border-radius: 999px;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.case-study-more > summary::-webkit-details-marker {
+    display: none;
+}
+
+.case-study-more > summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.25s var(--ease);
+}
+
+.case-study-more[open] > summary::after {
+    transform: translateY(2px) rotate(-135deg);
+}
+
+.case-study-more > summary:hover {
+    border-color: var(--color-cyan);
+    background-color: var(--color-cyan-tint);
+}
+
+.case-study-more .when-open,
+.case-study-more[open] .when-closed {
+    display: none;
+}
+
+.case-study-more[open] .when-open {
+    display: inline;
+}
+
+.case-study-detail {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-line);
+    animation: case-open 0.4s var(--ease);
+}
+
+@keyframes case-open {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 960px) {
+    .case-study-detail {
+        grid-template-columns: 1fr;
+    }
+}
