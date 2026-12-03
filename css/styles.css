@@ -1556,3 +1556,23 @@ p a,
         grid-template-columns: 1fr;
     }
 }
+
+/* Third-party launch badge in the footer */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.footer-badge img {
+    height: 44px;
+    width: auto;
+    opacity: 0.9;
+    transition: opacity 0.2s ease;
+}
+
+.footer-badge:hover img {
+    opacity: 1;
+}
