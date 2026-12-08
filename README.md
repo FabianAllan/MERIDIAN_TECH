@@ -46,7 +46,9 @@ Opening `index.html` directly from disk works for the homepage, but links betwee
 
 ## Content Security Policy
 
-`vercel.json` only allows scripts from this site, styles from this site and Google Fonts, and form posts to Formspree. If you add a third-party script (analytics, chat widget, embeds), add its domain to the `Content-Security-Policy` header or it will be blocked.
+`vercel.json` only allows scripts from this site and Google Tag Manager, styles from this site and Google Fonts, analytics requests to Google Analytics, and form posts to Formspree. The GTM loader lives in `js/gtm.js` because inline scripts are blocked.
+
+GTM tags of type "Custom HTML" inject inline scripts and will be blocked; use Google's built-in tag templates (such as the Google tag for GA4) instead. If you add a third-party script (analytics, chat widget, embeds), add its domain to the `Content-Security-Policy` header or it will be blocked.
 
 ## Contact
 

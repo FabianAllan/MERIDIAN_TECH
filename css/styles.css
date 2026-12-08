@@ -1576,3 +1576,9 @@ p a,
 .footer-badge:hover img {
     opacity: 1;
 }
+
+/* GTM noscript fallback stays invisible */
+.gtm-noscript {
+    display: none;
+    visibility: hidden;
+}
