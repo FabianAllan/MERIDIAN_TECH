@@ -48,6 +48,8 @@ Opening `index.html` directly from disk works for the homepage, but links betwee
 
 `vercel.json` only allows scripts from this site and Google Tag Manager, styles from this site and Google Fonts, analytics requests to Google Analytics, and form posts to Formspree. The GTM loader lives in `js/gtm.js` because inline scripts are blocked.
 
+Google Analytics 4 (`G-TDL1T6ZXCE`) is installed directly by `js/analytics.js`. Do not also add a Google tag for that ID inside the GTM container, or page views will be counted twice. Use GTM for any other tags.
+
 GTM tags of type "Custom HTML" inject inline scripts and will be blocked; use Google's built-in tag templates (such as the Google tag for GA4) instead. If you add a third-party script (analytics, chat widget, embeds), add its domain to the `Content-Security-Policy` header or it will be blocked.
 
 ## Contact
